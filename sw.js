@@ -1,5 +1,5 @@
 // மூணு விதை – offline cache. Bump VERSION on every release so phones pick up the update.
-const VERSION = "mv-2026-12-30-2";
+const VERSION = "mv-2026-12-30-3";
 const FILES = [
  "./",
  "index.html",
